@@ -26,7 +26,7 @@ The code repositories for the Master's thesis "Evaluating Memory-Augmented Retri
 
 The code repository for the Master's thesis "Beyond Generic Responses: Achieving Brand Consistency in AI Chatbots Through Context-Aware Tone Adaptation": https://github.com/Abdulmalik740/Brand_consistent_chatbot
 
-ELFMo Decision Lab is a hackathon MVP comparing adaptive RAG with Jev-style sufficiency decisions against large RAG, measuring context usage and total model cost: [source code](https://github.com/marcoscobo/elfmo-decision-lab) · [protected app](https://elfmo-decision-lab.vercel.app) (Vercel Authentication required).
+ELFMo Decision Lab is a UI for comparing adaptive RAG with Jev-style sufficiency decisions against large RAG, measuring context usage and total model cost: https://github.com/marcoscobo/elfmo-decision-lab
 
 University of Helsinki ELFMo-related publications https://researchportal.helsinki.fi/fi/projects/engineering-large-foundational-models-for-enterprise-integration/publications/
 
