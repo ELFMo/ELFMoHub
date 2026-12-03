@@ -28,6 +28,8 @@ The code repository for the Master's thesis "Beyond Generic Responses: Achieving
 
 ELFMo Decision Lab is a UI for comparing adaptive RAG with Jev-style sufficiency decisions against large RAG, measuring context usage and total model cost: https://github.com/marcoscobo/elfmo-decision-lab
 
+ELFMo Split Scorecard, by Granlund, is an open kit for deciding how to split one task between a small local model and a large cloud model. It runs the same cases through several splits (all to the cloud, an EU-hosted open model, all on the small model, a fixed cut, a small model that masks names, a small model that reads and sends only a summary, plain rules) and scores each on quality, on which planted secrets crossed the boundary (two attacker models also try to name the hidden project, person or shop), and on cost and time. A suggest step then says which splits meet a partner's stated requirements, or that the cases cannot show it yet. The kit comes with a file contract and AI-assistant skills for building your own case set, and with five synthetic case sets and runs: Granlund's drawing sheets and prose, a scam-message check, Solita's nurse-line calls and Nosto's agentic shopper. Apache-2.0: [source code](https://github.com/GranlundAI/elfmo-split-scorecard) · [slides](https://raw.githack.com/GranlundAI/elfmo-split-scorecard/main/docs/presentation.html) · [partner guide](https://github.com/GranlundAI/elfmo-split-scorecard/blob/main/docs/partner-guide.md)
+
 University of Helsinki ELFMo-related publications https://researchportal.helsinki.fi/fi/projects/engineering-large-foundational-models-for-enterprise-integration/publications/
 
 ---
